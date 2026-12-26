@@ -1,6 +1,6 @@
 # Season records
 
-[Season 1 calendar](0001/calendar.json) · [Season 1 standings samples](0001/samples)
+[Season index](INDEX.md) · [Season 1 calendar](0001/calendar.json) · [Season 1 standings samples](0001/samples)
 
 Each numbered directory holds a UTC calendar and a `samples` folder. A scheduled job aims to capture one public ladder per hour. The filename identifies the UTC hour. The `observed` field records the actual time. Delayed jobs and outages can leave gaps. No scores are interpolated.
 

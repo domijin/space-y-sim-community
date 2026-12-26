@@ -2,10 +2,12 @@
 import datetime as dt
 import json
 import math
-from pathlib import Path
 import re
 import urllib.error
 import urllib.request
+from pathlib import Path
+
+from board import draw
 
 SITE = "https://space.domij.info"
 ROOT = Path(__file__).resolve().parent
@@ -19,7 +21,7 @@ def fetch(path):
 
 
 def iso(epoch):
-    return dt.datetime.fromtimestamp(epoch, dt.timezone.utc).isoformat().replace("+00:00", "Z")
+    return dt.datetime.fromtimestamp(epoch, dt.UTC).isoformat().replace("+00:00", "Z")
 
 
 def integer(n):
@@ -83,7 +85,7 @@ def main():
     n = integer(season["n"])
     if n != event["season"] or frame["clock"]["open"] is not True:
         raise ValueError("Season changed during recording. Retry.")
-    now = dt.datetime.now(dt.timezone.utc)
+    now = dt.datetime.now(dt.UTC)
     tick = integer(frame["tick"])
     folder = f"seasons/{n:04d}"
     save(folder + "/calendar.json", {"season": n, "start_tick": integer(season["start_tick"]),
@@ -114,3 +116,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    draw(ROOT)
