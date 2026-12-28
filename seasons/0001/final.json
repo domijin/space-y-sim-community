@@ -1,0 +1,19 @@
+{
+  "next_season_tick": 55394,
+  "season": 1,
+  "standings": [
+    {
+      "gain": 23383414.60114341,
+      "id": "co-sim-001",
+      "nev": 27492914.60114341,
+      "rank": 1
+    },
+    {
+      "gain": 0.0,
+      "id": "co-sim-002",
+      "nev": 4109500.0,
+      "rank": null
+    }
+  ],
+  "status": "final"
+}
