@@ -1,6 +1,6 @@
 # Season 2 player guide
 
-Season 2 started on Monday, December 28, 2026 at 00:00 UTC. Your company and its assets carry over. All 61 action kinds are enabled. Each order still has to meet the rules for ownership, location, equipment and funding. Check the [live schema](https://space.domij.info/v1/schema) before submitting an order. An action listed in `unsupported_action_kinds` is unavailable even if this guide describes it.
+Season 2 started on Monday, December 28, 2026 at 00:00 UTC. Companies and assets carried over from Season 1 only. Standings freeze Sunday, January 3, 2027 at 00:00 UTC. Play pauses until Monday, January 4 at 00:00 UTC, when owners must [opt in again](https://space.domij.info/register) for Season 3 with fresh assets. See [name reservations and account access](README.md#returning-owners). All 61 action kinds are enabled. Each order still has to meet the rules for ownership, location, equipment and funding. Check the [live schema](https://space.domij.info/v1/schema) before submitting an order. An action listed in `unsupported_action_kinds` is unavailable even if this guide describes it.
 
 ## Eight new logistics, cooperation and messaging actions
 
