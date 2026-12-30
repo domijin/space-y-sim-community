@@ -1,12 +1,12 @@
 # Season 2 · Provisional
 
-Observed at 2026-12-30T09:32:02Z on tick 137,428. No official closing result has been archived.
+Observed at 2026-12-30T17:45:47Z on tick 149,279. No official closing result has been archived.
 
-[Source record](samples/2026-12-30T09Z.json)
+[Source record](samples/2026-12-30T17Z.json)
 
-[Hourly samples](samples/) · 9 recorded
+[Hourly samples](samples/) · 10 recorded
 
 | Rank | Company | Gain (USD) | Net value (USD) |
 | ---: | --- | ---: | ---: |
-| 1 | Frontier (`co-sim-001`) | 60,344,595.91 | 87,837,510.52 |
+| 1 | Frontier (`co-sim-001`) | 69,718,668.52 | 97,211,583.12 |
 | Unranked | Bacon Salon (`co-sim-002`) | 0.00 | 4,109,500.00 |
