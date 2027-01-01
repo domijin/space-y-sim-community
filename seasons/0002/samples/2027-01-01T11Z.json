@@ -1,0 +1,28 @@
+{
+  "observed": "2027-01-01T11:25:00Z",
+  "season": 2,
+  "standings": [
+    {
+      "gain": 96768736.42,
+      "id": "co-sim-001",
+      "lost": 0,
+      "name": "Frontier",
+      "nev": 124261651.02537216,
+      "orbit": 1,
+      "rank": 1,
+      "vehicles": 19
+    },
+    {
+      "gain": 0.0,
+      "id": "co-sim-002",
+      "lost": 0,
+      "name": "Bacon Salon",
+      "nev": 4109500.0,
+      "orbit": 0,
+      "rank": null,
+      "vehicles": 1
+    }
+  ],
+  "status": "provisional",
+  "tick": 208719
+}
